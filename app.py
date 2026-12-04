@@ -1,4 +1,5 @@
 """Fashion classifier demo — upload a clothing photo or pick a test image."""
+import os
 import gzip
 from pathlib import Path
 
@@ -73,4 +74,5 @@ with gr.Blocks(title="Fashion Classifier") as demo:
     inp.change(classify, inp, [label, seen])
 
 if __name__ == "__main__":
-    demo.launch()
+    # 0.0.0.0 + $PORT so it also runs on hosts like Render; locally it opens on http://127.0.0.1:7860
+    demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))
