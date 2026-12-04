@@ -1,0 +1,5 @@
+torch
+gradio>=5
+numpy
+pillow
+matplotlib

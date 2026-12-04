@@ -1,0 +1,59 @@
+{
+  "test_accuracy": 0.9199,
+  "best_val_accuracy": 0.929,
+  "params": 468202,
+  "per_class_accuracy": {
+    "T-shirt/top": 0.877,
+    "Trouser": 0.982,
+    "Pullover": 0.895,
+    "Dress": 0.92,
+    "Coat": 0.906,
+    "Sandal": 0.967,
+    "Shirt": 0.731,
+    "Sneaker": 0.981,
+    "Bag": 0.981,
+    "Ankle boot": 0.959
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.0406350732456555,
+      "val_acc": 0.8312000036239624
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7707473946918141,
+      "val_acc": 0.8651999831199646
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6945481437249618,
+      "val_acc": 0.8931999802589417
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6371821809248491,
+      "val_acc": 0.9052000045776367
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6027578386133368,
+      "val_acc": 0.9071999788284302
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.576600142548301,
+      "val_acc": 0.9276000261306763
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.551727886650779,
+      "val_acc": 0.926800012588501
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.540076826208288,
+      "val_acc": 0.9290000200271606
+    }
+  ]
+}
